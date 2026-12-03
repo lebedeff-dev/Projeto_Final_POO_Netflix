@@ -290,3 +290,4 @@ A concepção do sistema, o desenvolvimento do código-fonte e as decisões téc
 - **LUÍS GUILHERME LEBEDEFF ROCHA MOTA** - [lebedeff-dev](https://github.com/lebedeff-dev)
 - **RENAN DE CARVALHO SÉRGIO** - [RenanDev2006](https://github.com/RenanDev2006)
 - **JÔNATAS ALVES OLIVEIRA** - [Jot4nas](https://github.com/Jot4nas)
+- **LEONARDO DOS SANTOS** - [leoosantoz](https://github.com/leoosantoz)
